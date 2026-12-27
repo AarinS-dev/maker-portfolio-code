@@ -13,8 +13,13 @@ My role: I came up with the idea and design, tested the game, and helped my team
 | File | What it does |
 |---|---|
 | `PairClient.client.lua` | Runs on each player's device. Switches the camera to the partner, adds the "YOU" marker, and guides players to an open chamber. |
-| `PairHandler.excerpt.server.lua` | Excerpt from the server script. Tells each player whose camera to use and runs the pairing countdown. |
+| `PairHandler.server.lua` | The main server script. Pairs players up, tells each player whose camera to use, and handles checkpoints, revives, and leaving. |
 | `ObstacleHandler.server.lua` | Runs the obstacles, including buttons that only work for one player in the pair. |
+| `ObstacleClient.client.lua` | Shows the obstacles on each player's screen, including the bridge that opens when two buttons are pressed at once. |
+| `TutorialHandler.server.lua` | Tracks which tutorial step each player is on. |
+| `TutorialClient.client.lua` | Shows the tutorial steps on screen. |
+| `CollisionsMain.server.lua` | Lets players walk through each other. |
+| `CollisionClient.client.lua` | Turns a part solid or not solid for one player. |
 
 ## Guess My Squishy Dumpling
 
@@ -22,12 +27,15 @@ Two players each pick a squishy. Tiles reveal pieces of the picture until someon
 
 Play it: https://www.roblox.com/games/89054386877361
 
-This game is built on a framework bought from Wazaply, a fellow Roblox developer. Part of the tile guessing system came from that framework. Shared with his permission, with the original comments left in.
+This game is built on a framework bought from Wazaply, a fellow Roblox developer. Part of the tile guessing system came from that framework. Shared with his permission, with the original comments left in. I added the 20x20 Extreme board.
 
 | File | What it does |
 |---|---|
 | `GridManager.lua` | Splits the picture across the tiles and picks which tile to reveal, with a pull toward the center of the board. |
 | `SpectatorRevealClient.client.lua` | Shows revealed tiles to people watching a match. |
+| `RevealClient.client.lua` | Moves the camera over the board, flashes the tiles, and flips the chosen one. |
+| `BoardImageClient.client.lua` | Builds the picture on each player's device so big boards don't lag. |
+| `PixelateModule.lua` | Blurs a picture into blocks. |
 
 ## The Lost Souls of Jiangshi Island (BWSI)
 
