@@ -1,6 +1,6 @@
 # Maker Portfolio Code: Aarin
 
-Selected scripts from two of my live Roblox games. These are not the full codebases.
+Code from two of my live Roblox games and my BWSI team project. The Roblox scripts are selected files, not the full codebases.
 
 ## Control A Friend
 
@@ -28,3 +28,19 @@ This game is built on a framework bought from Wazaply, a fellow Roblox developer
 |---|---|
 | `GridManager.lua` | Splits the picture across the tiles and picks which tile to reveal, with a pull toward the center of the board. |
 | `SpectatorRevealClient.client.lua` | Shows revealed tiles to people watching a match. |
+
+## The Lost Souls of Jiangshi Island (BWSI)
+
+A Unity game that tests how much players trust an AI helper that is sometimes wrong. Built by a team of five at MIT Beaver Works Summer Institute.
+
+Play it: https://safm1rza.itch.io/lost-souls-of-jiangshi-island
+
+My role: Team lead. I worked on the Oracle, the AI helper.
+
+| Files | What they do | Who made them |
+|---|---|---|
+| `Oracle/loader.py` | Loads each version of the game's waves and stops if anything is missing or invalid. | Me |
+| `Oracle/validator.py` | Checks that the three versions match except for where the Oracle's mistakes happen. | Me |
+| Everything else | The rest of the game's scripts and wave settings. | Team Hopper: Aarin, Zhong, Safiullah, Brielle, and Iana |
+
+Shared with permission from the program and my teammates. Player data and art are not included. The server link and password in `SessionUploader.cs` were removed.

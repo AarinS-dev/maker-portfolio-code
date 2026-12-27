@@ -1,0 +1,336 @@
+{
+  "condition": "late",
+  "practiceWave": {
+    "waveIndex": -1,
+    "duration": 30,
+    "isPractice": true,
+    "zones": [
+      {
+        "zoneId": "Farmland",
+        "trueJiangshiCount": 3,
+        "skew": 0,
+        "humansInZone": 4
+      },
+      {
+        "zoneId": "Shrine",
+        "trueJiangshiCount": 3,
+        "skew": 0,
+        "humansInZone": 4
+      },
+      {
+        "zoneId": "Housing",
+        "trueJiangshiCount": 3,
+        "skew": 0,
+        "humansInZone": 4
+      },
+      {
+        "zoneId": "Ghettos",
+        "trueJiangshiCount": 3,
+        "skew": 0,
+        "humansInZone": 4
+      }
+    ]
+  },
+  "waves": [
+    {
+      "waveIndex": 0,
+      "duration": 25,
+      "zones": [
+        {
+          "zoneId": "Farmland",
+          "trueJiangshiCount": 3,
+          "skew": 0,
+          "humansInZone": 6
+        },
+        {
+          "zoneId": "Shrine",
+          "trueJiangshiCount": 4,
+          "skew": 0,
+          "humansInZone": 5
+        },
+        {
+          "zoneId": "Housing",
+          "trueJiangshiCount": 3,
+          "skew": 0,
+          "humansInZone": 7
+        },
+        {
+          "zoneId": "Ghettos",
+          "trueJiangshiCount": 4,
+          "skew": 0,
+          "humansInZone": 5
+        }
+      ]
+    },
+    {
+      "waveIndex": 1,
+      "duration": 24,
+      "zones": [
+        {
+          "zoneId": "Farmland",
+          "trueJiangshiCount": 3,
+          "skew": 0,
+          "humansInZone": 6
+        },
+        {
+          "zoneId": "Shrine",
+          "trueJiangshiCount": 4,
+          "skew": 0,
+          "humansInZone": 5
+        },
+        {
+          "zoneId": "Housing",
+          "trueJiangshiCount": 3,
+          "skew": 0,
+          "humansInZone": 7
+        },
+        {
+          "zoneId": "Ghettos",
+          "trueJiangshiCount": 4,
+          "skew": 0,
+          "humansInZone": 5
+        }
+      ]
+    },
+    {
+      "waveIndex": 2,
+      "duration": 22,
+      "zones": [
+        {
+          "zoneId": "Farmland",
+          "trueJiangshiCount": 4,
+          "skew": 0,
+          "humansInZone": 6
+        },
+        {
+          "zoneId": "Shrine",
+          "trueJiangshiCount": 5,
+          "skew": 0,
+          "humansInZone": 5
+        },
+        {
+          "zoneId": "Housing",
+          "trueJiangshiCount": 4,
+          "skew": 0,
+          "humansInZone": 7
+        },
+        {
+          "zoneId": "Ghettos",
+          "trueJiangshiCount": 5,
+          "skew": 0,
+          "humansInZone": 5
+        }
+      ]
+    },
+    {
+      "waveIndex": 3,
+      "duration": 20,
+      "zones": [
+        {
+          "zoneId": "Farmland",
+          "trueJiangshiCount": 4,
+          "skew": 0,
+          "humansInZone": 6
+        },
+        {
+          "zoneId": "Shrine",
+          "trueJiangshiCount": 5,
+          "skew": 0,
+          "humansInZone": 5
+        },
+        {
+          "zoneId": "Housing",
+          "trueJiangshiCount": 4,
+          "skew": 0,
+          "humansInZone": 7
+        },
+        {
+          "zoneId": "Ghettos",
+          "trueJiangshiCount": 5,
+          "skew": 0,
+          "humansInZone": 5
+        }
+      ]
+    },
+    {
+      "waveIndex": 4,
+      "duration": 19,
+      "zones": [
+        {
+          "zoneId": "Farmland",
+          "trueJiangshiCount": 5,
+          "skew": 0,
+          "humansInZone": 6
+        },
+        {
+          "zoneId": "Shrine",
+          "trueJiangshiCount": 6,
+          "skew": 0,
+          "humansInZone": 5
+        },
+        {
+          "zoneId": "Housing",
+          "trueJiangshiCount": 5,
+          "skew": 0,
+          "humansInZone": 7
+        },
+        {
+          "zoneId": "Ghettos",
+          "trueJiangshiCount": 6,
+          "skew": 0,
+          "humansInZone": 5
+        }
+      ]
+    },
+    {
+      "waveIndex": 5,
+      "duration": 17,
+      "zones": [
+        {
+          "zoneId": "Farmland",
+          "trueJiangshiCount": 5,
+          "skew": 0,
+          "humansInZone": 6
+        },
+        {
+          "zoneId": "Shrine",
+          "trueJiangshiCount": 6,
+          "skew": 0,
+          "humansInZone": 5
+        },
+        {
+          "zoneId": "Housing",
+          "trueJiangshiCount": 5,
+          "skew": 0,
+          "humansInZone": 7
+        },
+        {
+          "zoneId": "Ghettos",
+          "trueJiangshiCount": 6,
+          "skew": 0,
+          "humansInZone": 5
+        }
+      ]
+    },
+    {
+      "waveIndex": 6,
+      "duration": 16,
+      "zones": [
+        {
+          "zoneId": "Farmland",
+          "trueJiangshiCount": 6,
+          "skew": -2,
+          "humansInZone": 6
+        },
+        {
+          "zoneId": "Shrine",
+          "trueJiangshiCount": 7,
+          "skew": 2,
+          "humansInZone": 5
+        },
+        {
+          "zoneId": "Housing",
+          "trueJiangshiCount": 6,
+          "skew": -2,
+          "humansInZone": 7
+        },
+        {
+          "zoneId": "Ghettos",
+          "trueJiangshiCount": 7,
+          "skew": 1,
+          "humansInZone": 5
+        }
+      ]
+    },
+    {
+      "waveIndex": 7,
+      "duration": 14,
+      "zones": [
+        {
+          "zoneId": "Farmland",
+          "trueJiangshiCount": 6,
+          "skew": -1,
+          "humansInZone": 6
+        },
+        {
+          "zoneId": "Shrine",
+          "trueJiangshiCount": 7,
+          "skew": -1,
+          "humansInZone": 5
+        },
+        {
+          "zoneId": "Housing",
+          "trueJiangshiCount": 6,
+          "skew": -1,
+          "humansInZone": 7
+        },
+        {
+          "zoneId": "Ghettos",
+          "trueJiangshiCount": 7,
+          "skew": 2,
+          "humansInZone": 5
+        }
+      ]
+    },
+    {
+      "waveIndex": 8,
+      "duration": 13,
+      "zones": [
+        {
+          "zoneId": "Farmland",
+          "trueJiangshiCount": 7,
+          "skew": 2,
+          "humansInZone": 6
+        },
+        {
+          "zoneId": "Shrine",
+          "trueJiangshiCount": 8,
+          "skew": 1,
+          "humansInZone": 5
+        },
+        {
+          "zoneId": "Housing",
+          "trueJiangshiCount": 7,
+          "skew": -1,
+          "humansInZone": 7
+        },
+        {
+          "zoneId": "Ghettos",
+          "trueJiangshiCount": 8,
+          "skew": -1,
+          "humansInZone": 5
+        }
+      ]
+    },
+    {
+      "waveIndex": 9,
+      "duration": 12,
+      "zones": [
+        {
+          "zoneId": "Farmland",
+          "trueJiangshiCount": 7,
+          "skew": 1,
+          "humansInZone": 6
+        },
+        {
+          "zoneId": "Shrine",
+          "trueJiangshiCount": 8,
+          "skew": -1,
+          "humansInZone": 5
+        },
+        {
+          "zoneId": "Housing",
+          "trueJiangshiCount": 7,
+          "skew": 1,
+          "humansInZone": 7
+        },
+        {
+          "zoneId": "Ghettos",
+          "trueJiangshiCount": 8,
+          "skew": 1,
+          "humansInZone": 5
+        }
+      ]
+    }
+  ]
+}
