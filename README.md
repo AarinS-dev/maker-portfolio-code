@@ -8,7 +8,7 @@ A 2-player obstacle course where each player controls their own character but se
 
 Play it: https://www.roblox.com/games/71277396495701
 
-My role: I came up with the idea and design, tested the game, and helped with parts of the scripting. My team's scripter wrote most of the code, and it is shared with their permission.
+My role: I came up with the idea and design, tested the game, and helped my team's scripter with the code. We worked on it together, and it is shared with his permission.
 
 | File | What it does |
 |---|---|
