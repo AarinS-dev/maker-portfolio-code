@@ -2,11 +2,6 @@ local AssetService = game:GetService("AssetService")
 
 local GridManager = {}
 
--- Cache of image sizes, keyed by imageId. Populated purely at runtime by measureImageSize --
--- each image is measured at most once per server, then served from here. NOTHING is hardcoded,
--- so this template works with any images: swap the ids in GameModeModule and their sizes are
--- discovered automatically. prewarmImageSizes (called at server start) fills this in advance
--- so matches read from cache instead of measuring mid-gameplay.
 local imageSizeCache = {}
 
 -- Measure an image's true pixel size via a throwaway EditableImage. Retries with backoff,
@@ -67,17 +62,6 @@ function GridManager.assignTilePositions(gridModel, gridSize, referenceCFrame)
 	return tileMap
 end
 
--- Resolve an image's true pixel size at runtime -- works with ANY image, nothing hardcoded.
--- Cache-first, then measure (with retries) and cache the result. With prewarm running at
--- server start, this is essentially always a cache hit by the time a match builds a board.
---
--- Returns nil when the image genuinely can't be measured (invalid/moderated/no access, or
--- sustained throttling). Callers MUST treat nil as "size unknown -- don't render yet" and
--- must NEVER substitute a guessed size. Guessing is exactly what broke this before: a fixed
--- 512x512 fallback mis-cropped every non-512 board (small images crammed into the top-left
--- corner, large images zoomed into their top-left quarter). The board-setup call site already
--- guards on a truthy size, so nil simply defers the image layer (tiles show covers) and it
--- self-heals on a later build once the size resolves -- never a corrupt render.
 function GridManager.getImageSize(imageId)
     local cached = imageSizeCache[imageId]
     if cached then
@@ -92,13 +76,6 @@ function GridManager.getImageSize(imageId)
     return nil
 end
 
--- Pre-measure a list of image ids once at server start (call from your server bootstrap).
--- Warms the cache so matches read sizes instantly instead of measuring mid-gameplay, and
--- spaces the calls out so the burst doesn't throttle itself. Any image that fails a round is
--- retried in later rounds (with backoff between rounds), so a transient throttle at boot
--- doesn't permanently leave an image unmeasured. Safe to call more than once; cached ids are
--- skipped. Images that still can't be measured after every round are warned about -- they're
--- almost always invalid, moderated, or not accessible to this experience.
 function GridManager.prewarmImageSizes(imageIds)
     task.spawn(function()
         local pending = {}
