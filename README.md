@@ -1,6 +1,6 @@
 # Maker Portfolio Code: Aarin
 
-Code from two of my live Roblox games and my BWSI team project. 
+Code from two of my live Roblox games and my BWSI team project. For the Roblox games, I shared the main game scripts instead of the full code because both games are live and could be copied. 
 
 ## Control A Friend
 
