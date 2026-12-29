@@ -1,6 +1,6 @@
 # Maker Portfolio Code: Aarin
 
-Code from two of my live Roblox games and my BWSI team project. The Roblox scripts are selected files, not the full codebases.
+Code from two of my live Roblox games and my BWSI team project. 
 
 ## Control A Friend
 
@@ -27,7 +27,7 @@ Two players each pick a squishy. Tiles reveal pieces of the picture until someon
 
 Play it: https://www.roblox.com/games/89054386877361
 
-This game is built on a framework bought from Wazaply, a fellow Roblox developer. Part of the tile guessing system came from that framework. Shared with his permission, with the original comments left in. I added the 20x20 Extreme board.
+This game is built on a framework bought from Wazaply, a fellow Roblox developer. Part of the tile guessing system came from that framework. Shared with his permission. I added the 20x20 Extreme board.
 
 | File | What it does |
 |---|---|
